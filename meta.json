@@ -1,0 +1,56 @@
+{
+  "scope": "flow",
+  "today": {
+    "text": "every install signs up on “Join 50M+ investors making smarter decisions”, builds a watchlist and lands on Watchlist; the one paywall, “Grandmaster Your Investment Strategy”, is the same for everyone",
+    "source": "audit_frames"
+  },
+  "prices": {
+    "yearly": "$349.99",
+    "monthly": "$49.99",
+    "source": "US App Store listing, In-App Purchases (“Premium Yearly”, “Premium Monthly”; also “Top 25 Analysts 1 Month” $6.99 and “Top Smart Score Stocks 1 Month” $9.99)"
+  },
+  "asks": [
+    "What brings you to TipRanks?",
+    "Which signal do you check first?",
+    "How do you want to track your portfolio?"
+  ],
+  "paywall": {
+    "headline": "Put the best Wall Street analysts to work for you",
+    "uses_answers": true
+  },
+  "flows": [
+    {
+      "channel": "Answer",
+      "term": "What Wall Street analysts think",
+      "headline": "Smarter Investing Starts Here",
+      "paywall_opens_on": "Premium yearly, beside Top 25 Analysts at $6.99 a month",
+      "note": "analyst alerts switched on for the stocks they picked, before any price"
+    },
+    {
+      "channel": "Answer",
+      "term": "Data-driven stock scores",
+      "headline": "Which signal do you check first?",
+      "paywall_opens_on": "the Smart Score, Premium at $349.99 a year stated large",
+      "note": "a Smart Score example read in full before the paywall"
+    },
+    {
+      "channel": "Answer",
+      "term": "Tracking my portfolio",
+      "headline": "How do you want to track your portfolio?",
+      "paywall_opens_on": "4.8 from 19K US ratings and their own review, the year as $29.17 a month",
+      "note": "holdings and sector split shown before any price"
+    }
+  ],
+  "rebuild": "one new question, “What brings you to TipRanks?”, picks the first win, the paywall headline and the plan it opens on, and the account is asked for last",
+  "ads": "no ads promoting the app found on Meta, Google or Apple Ads; the three flows follow the answer instead",
+  "ideas": [
+    { "n": 1, "title": "Ask what brought them, and let the answer pick the paywall", "screen": "Their answer", "outcome": "CR +15–20%" },
+    { "n": 2, "title": "A first win from that answer, before any price", "screen": "First win", "outcome": "CR +10–20%" },
+    { "n": 3, "title": "Ask for the account after the first win", "screen": "Account", "outcome": "CR +5–10% · ARPU +10–17%" },
+    { "n": 4, "title": "Offer the plan that fits the answer", "screen": "Paywall", "outcome": "CR +5–15% · ARPU +3–8%" },
+    { "n": 5, "title": "Put your 4.8 and a real review by the button", "screen": "Paywall", "outcome": "CR +5–10%" }
+  ],
+  "outcome": { "cr": "+10–20%", "arpu": "+5–15%" },
+  "languages": ["en", "es"],
+  "liveUrl": "https://eddieatadapty.github.io/tipranks-flow-rebuild/"
+}
